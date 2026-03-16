@@ -1,0 +1,11 @@
+{
+  "name": "codex-code-book-chapter8",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "workspaceFolder": "/workspaces/codex-code-book-chapter8",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "lts"
+    }
+  },
+  "postCreateCommand": "npm install"
+}

@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Photo Lifelog MVP",
+    "slug": "photo-lifelog-mvp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-location",
+      "expo-sqlite"
+    ]
+  }
+}
